@@ -1,32 +1,30 @@
 
-# Library Management System
+# 📚 Library Management System
 
-A Python-based desktop application for managing library book records using Tkinter and SQLite3.
+A desktop-based Library Management System built with Python, Tkinter, and SQLite3 to simplify book management and maintain library records efficiently.
 
-## Overview
-
-The Library Management System provides a user-friendly graphical interface for managing books, maintaining records, and generating library reports.
-
-## Features
+## 🚀 Features
 
 - Add new books
-- Display all available books
+- View all book records
 - Search books by title or author
-- Update existing book records
-- Delete books by ID
+- Update book information
+- Delete book records
 - Generate library reports
-- Store records using SQLite database
+- Automatic database initialization
 - User-friendly graphical interface
+- Persistent data storage
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- Tkinter
-- SQLite3
-- Object and database management
-- Unit Testing
+| Technology | Purpose |
+|------------|---------|
+| Python | Core programming |
+| Tkinter | Graphical user interface |
+| SQLite3 | Database management |
+| Unittest | Application testing |
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 library-management-system/
@@ -36,35 +34,40 @@ library-management-system/
 └── README.md
 ```
 
-The SQLite database is generated automatically.
+## ⚙️ Installation
 
-## Installation
-
-Clone this repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/alihassanrizwi473-hash/library-management-system.git
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the project directory
 
 ```bash
 cd library-management-system
 ```
 
-Make sure Python 3 and Tkinter are installed on your system.
-
-## How to Run
-
-Run the following command:
+### 3. Run the application
 
 ```bash
 python project.py
 ```
 
-The graphical interface will open, allowing you to manage library records.
+Make sure Python 3 and Tkinter are installed.
 
-## Testing
+The SQLite database will be initialized automatically.
+
+## 🗄️ Database Management
+
+The application uses SQLite3 to manage book records, including:
+
+- Book ID
+- Book title
+- Author name
+- Publication year
+
+## 🧪 Testing
 
 Run the unit tests using:
 
@@ -72,33 +75,26 @@ Run the unit tests using:
 python -m unittest test_project.py
 ```
 
-## Learning Objectives
+## 🎯 Project Objectives
 
+- Efficient library record management
 - Python GUI development
-- SQLite database integration
+- Database integration
 - CRUD operations
-- Database management
-- Software testing
+- Application testing
 
-## Maintainer of This Fork
+## 🤝 Contributing
 
-Ali Hassan
+Suggestions, improvements, and contributions are welcome.
+
+## 👤 Maintainer
+
+**Ali Hassan**
 
 GitHub: https://github.com/alihassanrizwi473-hash
 
-## Original Project
 
-This repository is a fork of an existing open-source project, maintained for educational and practical learning purposes.
+## 📄 License
 
-Original developer: Maryam-tli
-
-Original repository:
-https://github.com/Maryam-tli/library_management
-
-Original demonstration:
-https://youtu.be/GviKh5Z56YA
-
-## License
-
-This project is distributed under the MIT License.
-Original copyright and license notices are retained.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for more details.
